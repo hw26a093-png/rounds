@@ -1,6 +1,0 @@
-{
-  "name": "Circular Shooter 1v1",
-  "description": "A physics-based 1v1 shooting game featuring bullets with circular/curved trajectories and advanced platforming mechanics like double jumps and wall jumps.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
